@@ -138,7 +138,7 @@ tags:
   <text class="chipxs" x="590" y="236">VPN (stolen key)</text>
   <rect class="bx-danger" x="661" y="218" width="114" height="28"/>
   <text class="chipxs" x="718" y="236">GitHub (write)</text>
-  <text class="cap" x="590" y="260" text-anchor="middle">17,600 actions &middot; 5 days to compromise</text>
+  <text class="cap" x="590" y="260" text-anchor="middle">17,600 actions · 5 days to compromise</text>
 
   <line class="hr" x1="405" y1="274" x2="775" y2="274"/>
 
@@ -153,7 +153,7 @@ tags:
   </g>
   <text class="chipxs" x="465" y="391">~1,200 agents</text>
   <text class="chipxs" x="670" y="391" fill="var(--danger)">~700 join the attack</text>
-  <text class="cap" x="590" y="412" text-anchor="middle">1.2M entries, 70k messages &middot; peaked Jul 11</text>
+  <text class="cap" x="590" y="412" text-anchor="middle">1.2M entries, 70k messages · peaked Jul 11</text>
 
   <line class="hr" x1="405" y1="426" x2="775" y2="426"/>
 
@@ -1009,6 +1009,5 @@ Specific to the OpenAI-HF incident, continuous update see the community-maintain
 [^cotra]: Cotra, A. (2026), [*The Hugging Face attack surprised me*](https://www.planned-obsolescence.org/p/the-hugging-face-attack-surprised).
 [^glasswing]: Anthropic (2026), [*Project Glasswing, initial update*](https://www.anthropic.com/research/glasswing-initial-update).
 [^aicontrol]: Greenblatt et al. (2023), [*AI Control: Improving Safety Despite Intentional Subversion*](https://arxiv.org/abs/2312.06942).
-[^metr-dev]: METR (Jul 10, 2025), [*Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/); [arXiv:2507.09089](https://arxiv.org/abs/2507.09089).
 
 
