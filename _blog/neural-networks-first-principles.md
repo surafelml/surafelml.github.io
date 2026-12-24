@@ -1,5 +1,5 @@
 ---
-title: "The Context We Can't Afford to Lose: Neural Networks from First Principles"
+title: "From Neurons to Agents: Neural Networks from First Principles"
 date: 2026-05-17
 last_modified_at: 2026-05-17
 published: true
