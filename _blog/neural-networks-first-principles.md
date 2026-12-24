@@ -463,7 +463,7 @@ They all build on the foundations here, so this is the post to read first.
 **3. Sequences, attention and scale**
 
 <ol start="8">
-<li id="ref-8">Hochreiter &amp; Schmidhuber (1997), <a href="https://www.bioinf.jku.at/publications/older/2604.pdf"><em>Long Short-Term Memory</em></a>, Neural Computation. <a href="#cite-8" title="back to text">↩</a></li>
+<li id="ref-8">Hochreiter &amp; Schmidhuber (1997), <a href="https://doi.org/10.1162/neco.1997.9.8.1735"><em>Long Short-Term Memory</em></a>, Neural Computation. <a href="#cite-8" title="back to text">↩</a></li>
 <li id="ref-9">Bahdanau, Cho &amp; Bengio (2015), <a href="https://arxiv.org/abs/1409.0473"><em>Neural Machine Translation by Jointly Learning to Align and Translate</em></a>. <a href="#cite-9" title="back to text">↩</a></li>
 <li id="ref-10">Vaswani et al. (2017), <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>. <a href="#cite-10" title="back to text">↩</a></li>
 <li id="ref-11">Devlin et al. (2018), <a href="https://arxiv.org/abs/1810.04805"><em>BERT: Pre-training of Deep Bidirectional Transformers</em></a>. <a href="#cite-11" title="back to text">↩</a></li>
