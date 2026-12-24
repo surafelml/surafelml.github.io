@@ -63,7 +63,7 @@
   authors: "<u>S. M. Lakew</u>, M. Federico, Y. Wang, C. Hoang, Y. Virkar, R. Barra-Chicote, R. Maas"
   venue: "ICASSP 2021"
   paper_url: "https://arxiv.org/abs/2103.10532"
-  code_url: "https://github.com/awslabs/sockeye/pull/1048"
+  code_url: "https://github.com/awslabs/sockeye"
 
 - title: "Self-Learning for Zero-Shot Neural Machine Translation"
   featured: true

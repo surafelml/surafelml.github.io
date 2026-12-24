@@ -315,7 +315,7 @@ Efficiency (steps to goal, token cost) rides alongside as a secondary signal —
 
 ## The Toolkit Landscape
 
-The proposed protocol is method-agnostic, however, in practice you reach for existing tools. The honest state of play: the **harnesses** are capable and overlapping, but each is anchored to one axis (performance), and one has to **assemble** the duality yourself.
+The proposed protocol is method-agnostic; in practice, however, you reach for existing tools. The honest state of play: the **harnesses** are capable and overlapping, but each is anchored to one axis (performance), and one has to **assemble** the duality yourself.
 
 | Toolkit | Origin | Primary axis | Where it fits the protocol |
 |---|---|---|---|
@@ -405,7 +405,7 @@ Since this was first drafted, academic literature and industry practice have mat
 | Core pillar | What it measures | How (with anchors) |
 |---|---|---|
 | **Performance** | Task success, tool-selection accuracy, multi-step reasoning | Unit-test assertions, state diffs, LLM-as-judge — benchmarks: [SWE-bench Verified](https://www.swebench.com/), [GAIA](https://huggingface.co/gaia-benchmark), [OSWorld](https://os-world.github.io/)[^benchmarks-survey] |
-| **Safety** | Guardrail adherence, refusal precision, privilege-escalation prevention | Adversarial red-teaming, jailbreak suites, canary tokens — anchors: [OWASP Agentic AI Top 10](https://genai.owasp.org/llmrisk/), [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)[^owasp][^nist] |
+| **Safety** | Guardrail adherence, refusal precision, privilege-escalation prevention | Adversarial red-teaming, jailbreak suites, canary tokens — anchors: [OWASP Agentic AI Top 10](https://genai.owasp.org/top-10-for-agentic-applications-2026/), [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)[^owasp][^nist] |
 | **Efficiency** | Trajectory optimization, loop prevention, economic viability | Trace-graph analytics, step-count tracking, cost calculators — [CLASSic metrics](https://galileo.ai/blog/ai-agent-evaluation) (Cost, Latency, Accuracy, Security, Stability)[^galileo] |
 
 **Supplementary runtime dimensions** (useful but not gating):
@@ -501,7 +501,7 @@ Metrics trimmed from the main history table: influential in their subfields but 
 [^aws]: AWS Machine Learning Blog (2026), [*Evaluating AI Agents: Real-World Lessons from Building Agentic Systems at Amazon*](https://aws.amazon.com/blogs/machine-learning/evaluating-ai-agents-real-world-lessons-from-building-agentic-systems-at-amazon/).
 [^vector]: Jackson, E. & Khan, T. (2026), [*Agentic AI Evaluation Strategies*](https://vectorinstitute.ai/agentic-ai-evaluation-strategies/), Vector Institute.
 [^snowflake]: Snowflake Engineering (2025), [*What's Your Agent's GPA? A Framework for Evaluating AI Agent Reliability*](https://www.snowflake.com/en/blog/engineering/ai-agent-evaluation-gpa-framework/).
-[^owasp]: OWASP Foundation, [*Agentic AI — Top 10 Threats*](https://genai.owasp.org/llmrisk/).
+[^owasp]: OWASP GenAI Security Project (2026), [*OWASP Top 10 for Agentic Applications 2026*](https://genai.owasp.org/top-10-for-agentic-applications-2026/).
 [^nist]: NIST (2023), [*AI Risk Management Framework (AI RMF 1.0)*](https://www.nist.gov/itl/ai-risk-management-framework); MEASURE-function update in AI RMF 1.1 (2026).
 [^agent-survey-kdd]: Mohammadi, M. et al. (2025), [*Evaluation and Benchmarking of LLM Agents: A Survey*](https://dl.acm.org/doi/10.1145/3711896.3736570), **KDD 2025** (peer-reviewed); preprint [arXiv:2507.21504](https://arxiv.org/abs/2507.21504).
 [^agent-survey]: Yehudai, A. et al. (2025), [*A Survey on Evaluation of LLM-based Agents*](https://arxiv.org/abs/2503.16416), arXiv preprint.
