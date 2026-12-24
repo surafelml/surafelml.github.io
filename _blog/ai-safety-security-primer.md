@@ -1,10 +1,10 @@
 ---
 title: "AI Safety & Security: A Primer for the Agentic Era"
-date: 2026-05-27
-last_modified_at: 2026-05-17
+date: 2026-05-17
+last_modified_at: 2026-05-27
 published: true
 emoji: "🛡️"
-excerpt: "Safety and security: two seventy-year-old problems that agents finally fuse. A primer on where AI safety meets AI security — and why that seam is the story of the next few years."
+excerpt: "Safety and security: two seventy-year-old problems that agents finally fuse. A primer on where AI safety meets AI security and why that seam is the story of the next few years."
 tags:
   - AI Safety
   - AI Security
@@ -13,8 +13,8 @@ tags:
   - Guardrails
 ---
 
-In 1960, the mathematician **Norbert Wiener** — the father of cybernetics — published a short
-essay in *Science*[^wiener] with a sentence that reads like it was written this year:
+In 1960, the mathematician **Norbert Wiener**, the father of cybernetics, published an
+essay[^wiener] with a sentence that reads like it was written this year:
 
 > *If we use, to achieve our purposes, a mechanical agency with whose operation we cannot
 > efficiently interfere once we have started it … we had better be quite sure that the
@@ -143,10 +143,10 @@ This is why two fields that used to live apart now have to be one conversation.
 **AI safety** asks: is the system doing what its designers *intended*? (alignment, control,
 systemic risk.) **AI security** asks: can an *adversary* make it do something else?
 (confidentiality, integrity, availability.) For a chatbot you could treat these separately.
-For an agent you cannot — an aligned agent with a compromised tool is as dangerous as a
+For an agent you cannot: an aligned agent with a compromised tool is as dangerous as a
 misaligned one.
 
-They also *fail* differently — and the safety side is just as concrete, with no attacker
+They also *fail* differently, and the safety side is just as concrete, with no attacker
 involved:
 
 | The system… | Safety failure | Security failure |
@@ -301,19 +301,20 @@ every hop.
   <text class="cap" x="360" y="206" text-anchor="middle">own boundary but shares no global view of what was already contaminated.</text>
 </svg>
 
-The defense problem multiplies too: each agent enforces its own trust boundary, but they
-share no global view of what was already compromised upstream.
+The defense problem compounds too: that asymmetry holds at every hop — each agent enforces
+its own trust boundary, but none has visibility into what an upstream agent already let
+through.
 
 ## Defense Mechanisms
 
-There is no silver bullet — no single mechanism provides comprehensive protection. Every
+There is no silver bullet: no single mechanism provides comprehensive protection. Every
 classifier has false negatives, every isolation boundary has edge cases, every guardrail can
-be bypassed under sufficient pressure. But there is a real toolkit, and combined judiciously
+be bypassed under sufficient pressure. But there is a real toolkit, and combined judiciously,
 the mechanisms compose.
 
 ### Guardrail classifiers
 
-A model that scores input/output for harm and blocks above a threshold — Llama
+A model that scores input/output for harm and blocks above a threshold: Llama
 Guard[^llamaguard], Constitutional Classifiers[^concls]. The classifier *p<sub>φ</sub>* is
 trained against a safety taxonomy or constitution; the gate is:
 
@@ -331,7 +332,7 @@ space, not on text — so it can generalize to unseen attacks that bypass output
 ### Dual-LLM / firewalls
 
 A *privileged* model orchestrates and calls tools but never sees raw untrusted text; a
-*quarantined* model reads the untrusted content and cannot act. The capable model reasons
+*quarantined* model reads the untrusted content and cannot act. The privileged model reasons
 over symbolic handles, not attacker-controlled strings (architecture below):
 
 ```text
@@ -371,20 +372,20 @@ Where:
 
 Tested in isolation, these mechanisms are **routinely bypassed**. The lesson is the one
 Nancy Leveson's system-safety engineering[^leveson] taught decades ago, recently recast for
-AI in Dobbe (2022)[^dobbe] — safety is a property of the *system*, not any component. The
+AI in Dobbe (2022)[^dobbe]: safety is a property of the *system*, not any component. The
 goal is to **stack independent layers** so a bypass of one is caught by the next.
 
 ### What actually works today
 
-The highest-leverage moves are unglamorous and available today[^opmoves]: **scope tool
-permissions to the task** (least privilege), require **human confirmation for irreversible
-actions**, and **log every tool call** for audit. And measuring whether any of it works is
+The highest-leverage moves are unglamorous and available today[^opmoves]: **scoping tool
+permissions to the task** (least privilege), requiring **human confirmation for irreversible
+actions**, and **logging every tool call** for audit. And measuring whether any of it works is
 its own open problem — safety benchmarks go stale as models train on them, and evaluation
 chronically lags capability.
 
 ## The frontier — what's worrying people now
 
-The live debates, and why they matter:
+The following is a short list of the live debates and why they matter (I'll be discussing these in depth in follow-up articles):
 
 - **Recursive self-improvement / automated AI R&D** — AI accelerating AI compresses the time
   humans have to notice and intervene. Good's 1965 idea, now with a roadmap.
@@ -404,10 +405,11 @@ sits at NIST as the public-sector counterpart driving standards and independent 
 This stopped being abstract in 2026. Anthropic's **Claude Mythos Preview**[^mythos] developed
 state-of-the-art *offensive* cyber capability — finding zero-day vulnerabilities and writing
 working exploits with minimal human guidance — not because it was trained to, but as a
-byproduct of better code and reasoning. The same capability cuts both ways: it now powers
-**Project Glasswing**[^glasswing], a defensive effort that surfaced 10,000+ critical
-vulnerabilities in its first month. That is the dual-use bind in a single example — and a live
-instance of the capability/oversight gap below: discovery has become AI-fast while patching —
+byproduct of better code and reasoning. The same capability cuts both ways: at time of
+writing, it's reported to power **Project Glasswing**[^glasswing], a defensive effort that
+surfaced 10,000+ high- and critical-severity vulnerabilities in its first month. That is
+the dual-use bind in a single example — and a live instance of the
+capability/oversight gap below: discovery has become AI-fast while patching —
 where the large majority of those findings remain unfixed at any given time — is still
 human-slow.
 
@@ -453,8 +455,8 @@ where capability is now outrunning the oversight built for it.
 4. **Defense-in-depth** — No single mechanism holds; layer them.
 5. **Operational hygiene** — Scope tool permissions to the task; require human confirmation for irreversible actions; audit every tool call.
 
-**End Note** -- This primer is the distilled front matter of a longer, living treatment — *AI Safety &
-Security: Foundations to the Agentic Frontier* — which goes deep on each thread, illustrations, and code. The notes lives
+**End Note** — This primer is the distilled front matter of a longer, living treatment — *AI Safety &
+Security: Foundations to the Agentic Frontier* — which goes deep on each thread, illustrations, and code. It lives
 [on GitHub](https://github.com/surafelml/ai-safety-security).
 
 ---
